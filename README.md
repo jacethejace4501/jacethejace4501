@@ -1,12 +1,12 @@
-Hello Welcome To My Profile
+welcome to my profile
 
-Im 12 hour time
+im use 12 hour time
 
-I Make Stuff For Minecraft And Other Stuff
+i make stuff for minecraft and other stuff
 
-Website: https://cat11meow.my.canva.site/
+website: https://cat11meow.my.canva.site/
 
-Modrinth: https://modrinth.com/user/cat11meow
+modrinth: https://modrinth.com/user/cat11meow
 
-Projects:
+projects:
 [Tweakso](https://cat11meow.my.canva.site/tweakso)
