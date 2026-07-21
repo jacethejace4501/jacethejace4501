@@ -1,6 +1,6 @@
 welcome to my profile
 
-im use 12 hour time
+i use 12 hour time
 
 i make stuff for minecraft and other stuff
 
